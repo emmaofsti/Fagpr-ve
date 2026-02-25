@@ -531,7 +531,7 @@ export default function Planlegging() {
                             Planlegging
                         </h1>
                         <p className="text-lg text-[var(--color-grey)] max-w-2xl">
-                            Planleggingsdel for fagprøve i salgsfaget – struktur, tidsplan, og faglig grunnlag.
+                            Planleggingsdel for fagprøve i salgsfaget
                         </p>
                     </AnimatedSection>
                 </div>
