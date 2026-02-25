@@ -2,7 +2,7 @@
 
 import React from "react";
 import AnimatedSection from "../components/AnimatedSection";
-import EditableText from "../components/EditableText";
+
 import { IconTarget, IconUsers, IconBook, IconChart, IconNotes } from "../components/Icons";
 
 const sections = [
@@ -39,16 +39,12 @@ export default function Gjennomforing() {
                             <div className="w-2 h-8 bg-[var(--color-teal)] rounded-full" />
                             <span className="text-sm text-[var(--color-grey)] uppercase tracking-wider font-medium">Fase 2</span>
                         </div>
-                        <EditableText
-                            as="h1"
-                            defaultText="Gjennomføring"
-                            className="text-4xl md:text-5xl font-bold text-[var(--color-primary)] mb-3"
-                        />
-                        <EditableText
-                            as="p"
-                            defaultText="Dokumenter gjennomføringen av fagprøven. Beskriv salgsprosessen, kundemøter og resultater."
-                            className="text-lg text-[var(--color-grey)] max-w-2xl"
-                        />
+                        <h1 className="text-4xl md:text-5xl font-bold text-[var(--color-primary)] mb-3">
+                            Gjennomføring
+                        </h1>
+                        <p className="text-lg text-[var(--color-grey)] max-w-2xl">
+                            Dokumenter gjennomføringen av fagprøven. Beskriv salgsprosessen, kundemøter og resultater.
+                        </p>
                     </AnimatedSection>
                 </div>
             </section>

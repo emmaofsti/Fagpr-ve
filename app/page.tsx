@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import EditableText from "./components/EditableText";
+
 
 export default function Forside() {
   return (
@@ -44,20 +44,20 @@ export default function Forside() {
 
         {/* Main Title */}
         <div className="animate-slide-up" style={{ animationDelay: "0.1s" }}>
-          <EditableText
-            as="h1"
-            defaultText="Emma Øfsti"
+          <h1
             className="text-6xl md:text-8xl font-bold text-[var(--color-primary)] tracking-tight leading-none mb-4"
-          />
+          >
+            Emma Øfsti
+          </h1>
         </div>
 
         {/* Subtitle */}
         <div className="animate-slide-up" style={{ animationDelay: "0.2s" }}>
-          <EditableText
-            as="h2"
-            defaultText="Fagprøve i Salgsfaget"
+          <h2
             className="text-xl md:text-2xl text-[var(--color-grey)] font-light tracking-wide mb-8"
-          />
+          >
+            Fagprøve i Salgsfaget
+          </h2>
         </div>
 
         {/* Decorative line */}
@@ -74,11 +74,9 @@ export default function Forside() {
             </svg>
             <div>
               <p className="text-xs text-[var(--color-grey)] mb-0.5 font-medium uppercase tracking-wider">Dato</p>
-              <EditableText
-                as="p"
-                defaultText="TBA"
-                className="text-[var(--color-primary)] font-medium"
-              />
+              <p className="text-[var(--color-primary)] font-medium">
+                TBA
+              </p>
             </div>
           </div>
         </div>

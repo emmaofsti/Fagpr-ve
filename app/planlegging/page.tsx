@@ -3,7 +3,7 @@
 import { useState, ReactNode } from "react";
 import AnimatedSection from "../components/AnimatedSection";
 import ExpandableCard from "../components/ExpandableCard";
-import EditableText from "../components/EditableText";
+
 import {
     IconScale,
     IconSearch,
@@ -527,16 +527,12 @@ export default function Planlegging() {
                                 Fase 1
                             </span>
                         </div>
-                        <EditableText
-                            as="h1"
-                            defaultText="Planlegging"
-                            className="text-4xl md:text-5xl font-bold text-[var(--color-primary)] mb-3"
-                        />
-                        <EditableText
-                            as="p"
-                            defaultText="Planleggingsdel for fagprøve i salgsfaget – struktur, tidsplan, og faglig grunnlag."
-                            className="text-lg text-[var(--color-grey)] max-w-2xl"
-                        />
+                        <h1 className="text-4xl md:text-5xl font-bold text-[var(--color-primary)] mb-3">
+                            Planlegging
+                        </h1>
+                        <p className="text-lg text-[var(--color-grey)] max-w-2xl">
+                            Planleggingsdel for fagprøve i salgsfaget – struktur, tidsplan, og faglig grunnlag.
+                        </p>
                     </AnimatedSection>
                 </div>
             </section>
@@ -562,14 +558,12 @@ export default function Planlegging() {
                             </h2>
                         </div>
                         <div className="space-y-3 text-[var(--color-foreground)] leading-relaxed">
-                            <EditableText
-                                as="p"
-                                defaultText="I denne fagprøven skal jeg løse fire oppgaver knyttet til organisering, produktvalg og markedsføring, reklamasjon og service. For å sikre en strukturert og faglig god gjennomføring har jeg valgt å bruke god tid på planlegging før selve gjennomføringen starter."
-                            />
-                            <EditableText
-                                as="p"
-                                defaultText="En grundig planlegging vil bidra til bedre struktur, redusert risiko for feil og mer bevisste valg underveis i arbeidet."
-                            />
+                            <p>
+                                I denne fagprøven skal jeg løse fire oppgaver knyttet til organisering, produktvalg og markedsføring, reklamasjon og service. For å sikre en strukturert og faglig god gjennomføring har jeg valgt å bruke god tid på planlegging før selve gjennomføringen starter.
+                            </p>
+                            <p>
+                                En grundig planlegging vil bidra til bedre struktur, redusert risiko for feil og mer bevisste valg underveis i arbeidet.
+                            </p>
                         </div>
                     </div>
                 </AnimatedSection>
@@ -697,11 +691,9 @@ export default function Planlegging() {
                             delay={0}
                         >
                             <div className="space-y-3">
-                                <EditableText
-                                    as="p"
-                                    defaultText="For å sikre kvalitet i arbeidet vil jeg:"
-                                    className="text-[var(--color-foreground)] leading-relaxed"
-                                />
+                                <p className="text-[var(--color-foreground)] leading-relaxed">
+                                    For å sikre kvalitet i arbeidet vil jeg:
+                                </p>
                                 <ul className="space-y-2">
                                     {[
                                         "Dobbeltsjekke økonomiske beregninger",
@@ -715,11 +707,9 @@ export default function Planlegging() {
                                         </li>
                                     ))}
                                 </ul>
-                                <EditableText
-                                    as="p"
-                                    defaultText="Jeg vil også sette av tid til gjennomlesing og forbedring før innlevering."
-                                    className="text-[var(--color-foreground)] leading-relaxed mt-3"
-                                />
+                                <p className="text-[var(--color-foreground)] leading-relaxed mt-3">
+                                    Jeg vil også sette av tid til gjennomlesing og forbedring før innlevering.
+                                </p>
                             </div>
                         </ExpandableCard>
 
@@ -729,11 +719,9 @@ export default function Planlegging() {
                             delay={50}
                         >
                             <div className="space-y-3">
-                                <EditableText
-                                    as="p"
-                                    defaultText="Etter gjennomføringen vil jeg reflektere over:"
-                                    className="text-[var(--color-foreground)] leading-relaxed"
-                                />
+                                <p className="text-[var(--color-foreground)] leading-relaxed">
+                                    Etter gjennomføringen vil jeg reflektere over:
+                                </p>
                                 <ul className="space-y-2">
                                     {[
                                         "Om jeg fulgte fremdriftsplanen",
@@ -747,11 +735,9 @@ export default function Planlegging() {
                                         </li>
                                     ))}
                                 </ul>
-                                <EditableText
-                                    as="p"
-                                    defaultText="Dette gir grunnlag for faglig refleksjon og videre utvikling."
-                                    className="text-[var(--color-foreground)] leading-relaxed mt-3"
-                                />
+                                <p className="text-[var(--color-foreground)] leading-relaxed mt-3">
+                                    Dette gir grunnlag for faglig refleksjon og videre utvikling.
+                                </p>
                             </div>
                         </ExpandableCard>
 

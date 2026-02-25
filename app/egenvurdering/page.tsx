@@ -2,7 +2,7 @@
 
 import React from "react";
 import AnimatedSection from "../components/AnimatedSection";
-import EditableText from "../components/EditableText";
+
 import { IconCalendar, IconChecklist, IconChat, IconBook, IconDocument, IconLightbulb } from "../components/Icons";
 
 const criteria = [
@@ -44,16 +44,12 @@ export default function Egenvurdering() {
                             <div className="w-2 h-8 bg-[var(--color-accent)] rounded-full" />
                             <span className="text-sm text-[var(--color-grey)] uppercase tracking-wider font-medium">Fase 3</span>
                         </div>
-                        <EditableText
-                            as="h1"
-                            defaultText="Egenvurdering"
-                            className="text-4xl md:text-5xl font-bold text-[var(--color-primary)] mb-3"
-                        />
-                        <EditableText
-                            as="p"
-                            defaultText="Vurder din egen innsats under fagprøven. Reflekter over styrker, forbedringspunkter og læringsutbytte."
-                            className="text-lg text-[var(--color-grey)] max-w-2xl"
-                        />
+                        <h1 className="text-4xl md:text-5xl font-bold text-[var(--color-primary)] mb-3">
+                            Egenvurdering
+                        </h1>
+                        <p className="text-lg text-[var(--color-grey)] max-w-2xl">
+                            Vurder din egen innsats under fagprøven. Reflekter over styrker, forbedringspunkter og læringsutbytte.
+                        </p>
                     </AnimatedSection>
                 </div>
             </section>
