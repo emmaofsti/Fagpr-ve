@@ -676,90 +676,26 @@ export default function Planlegging() {
                     </div>
                 </AnimatedSection>
 
-                {/* Expandable Cards Grid */}
+                {/* Hjelpemidler */}
                 <AnimatedSection animation="slide-up" delay={200}>
                     <h2
                         className="text-2xl font-bold text-[var(--color-primary)] mb-6"
                         style={{ fontFamily: "var(--font-urbanist)" }}
                     >
-                        Faglig grunnlag
+                        Hjelpemidler
                     </h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4 stagger-children">
-                        <ExpandableCard
-                            title="Kontrolltiltak"
-                            icon={<IconCheckCircle size={22} color="currentColor" />}
-                            delay={0}
-                        >
-                            <div className="space-y-3">
-                                <p className="text-[var(--color-foreground)] leading-relaxed">
-                                    For å sikre kvalitet i arbeidet vil jeg:
-                                </p>
-                                <ul className="space-y-2">
-                                    {[
-                                        "Dobbeltsjekke økonomiske beregninger",
-                                        "Kontrollere at fagbegreper brukes korrekt",
-                                        "Sikre at lover og regler er korrekt anvendt",
-                                        "Vurdere om løsningene er realistiske innenfor bedriftens rammer",
-                                    ].map((item, i) => (
-                                        <li key={i} className="flex items-start gap-2 text-[var(--color-foreground)]">
-                                            <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent)] mt-2 shrink-0" />
-                                            <span>{item}</span>
-                                        </li>
-                                    ))}
-                                </ul>
-                                <p className="text-[var(--color-foreground)] leading-relaxed mt-3">
-                                    Jeg vil også sette av tid til gjennomlesing og forbedring før innlevering.
-                                </p>
+                    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
+                        {hjelpemidler.map((item, idx) => (
+                            <div
+                                key={idx}
+                                className="flex flex-col items-center gap-2 p-4 bg-white rounded-xl border border-[var(--color-border)] hover:border-[var(--color-accent)]/40 hover:shadow-sm transition-all duration-200"
+                            >
+                                {item.icon}
+                                <span className="text-sm font-medium text-[var(--color-primary)] text-center">
+                                    {item.name}
+                                </span>
                             </div>
-                        </ExpandableCard>
-
-                        <ExpandableCard
-                            title="Plan for vurdering av eget arbeid"
-                            icon={<IconLightbulb size={22} color="currentColor" />}
-                            delay={50}
-                        >
-                            <div className="space-y-3">
-                                <p className="text-[var(--color-foreground)] leading-relaxed">
-                                    Etter gjennomføringen vil jeg reflektere over:
-                                </p>
-                                <ul className="space-y-2">
-                                    {[
-                                        "Om jeg fulgte fremdriftsplanen",
-                                        "Om løsningene er faglig begrunnet",
-                                        "Om jeg oppnådde målene i læreplanen",
-                                        "Hva jeg kunne gjort annerledes",
-                                    ].map((item, i) => (
-                                        <li key={i} className="flex items-start gap-2 text-[var(--color-foreground)]">
-                                            <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent)] mt-2 shrink-0" />
-                                            <span>{item}</span>
-                                        </li>
-                                    ))}
-                                </ul>
-                                <p className="text-[var(--color-foreground)] leading-relaxed mt-3">
-                                    Dette gir grunnlag for faglig refleksjon og videre utvikling.
-                                </p>
-                            </div>
-                        </ExpandableCard>
-
-                        <ExpandableCard
-                            title="Hjelpemidler"
-                            icon={<IconWrench size={22} color="currentColor" />}
-                            delay={100}
-                        >
-                            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-2">
-                                {hjelpemidler.map((item, idx) => (
-                                    <div
-                                        key={idx}
-                                        className="flex flex-col items-center gap-2 p-4 bg-gray-50 rounded-xl border border-[var(--color-border)] hover:border-[var(--color-accent)]/40 hover:shadow-sm transition-all duration-200"
-                                    >
-                                        {item.icon}
-                                        <span className="text-sm font-medium text-[var(--color-primary)] text-center">
-                                            {item.name}
-                                        </span>
-                                    </div>
-                                ))}
-                            </div>
-                        </ExpandableCard>
+                        ))}
                     </div>
                 </AnimatedSection>
             </div>
